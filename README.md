@@ -11,5 +11,5 @@ npm install
 npm run dev
 ```
 
-Open [https://shivangi-portfolio-mu.vercel.app/]([(https://shivangi-portfolio-mu.vercel.app/)]).
+Open [https://shivangi-portfolio-mu.vercel.app/]((https://shivangi-portfolio-mu.vercel.app/)).
 
