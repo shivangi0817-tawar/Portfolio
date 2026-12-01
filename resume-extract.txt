@@ -1,0 +1,48 @@
+SHIVANGI TAWAR  
+Punjab, India | +91-6280487968 | shivangitawar@gmail.com | https://www.linkedin.com/in/shivangi-tawar/ | 
+https://github.com/shivangi0817-tawar 
+PROFILE  
+Computer Science undergraduate pursuing B.E. in Cybersecurity with hands-on expertise in network security and secure software 
+development, backed by a filed Indian patent and three research papers accepted at national and international conferences. Skilled in 
+Python, Java, and C++, with applied experience in machine learning, explainable AI, and hardware-integrated security systems. Actively 
+seeking opportunities to apply strong technical and research foundations to real-world cybersecurity challenges.  
+TECHNICAL SKILLS  
+Cybersecurity & Operating Systems: Network Security, Cryptography, Wireshark, VeraCrypt, Steganography, Kali Linux, Windows  
+Programming & Scripting: Python, Java (DSA), C++, C, React.js, JavaScript  
+Tools & Platforms: Git, GitHub, VS Code, Google Colab, Jupyter Notebook    
+EDUCATION  
+Chitkara University | Aug 2024 – Aug 2028  
+Bachelor of Engineering - Computer Science Engineering (Cybersecurity)                                                           Current CGPA: 9.34/10.0  
+PROJECTS  
+DeceiveAI | Adaptive AI Cyber-Deception Platform                                                                                       — Aug 2026 (Ongoing)  
+● Demonstrates viability of LLM-powered adaptive deception beyond traditional scripted honeypots. 
+● Produces analyst-ready threat intelligence from live attacker sessions for enterprise SIEM platforms. 
+UlcerSense | AI/IoT-Based Smart Mattress for Predictive Healthcare Monitoring                                     — Jan 2026 to June 2026  
+● Engineered an IoT hardware prototype using FSR pressure sensors, MAX30102 pulse oximeter, and DS18B20 temperature 
+sensor, integrated via ESP32 for real-time multi-parameter patient monitoring  
+● Trained and deployed a Random Forest machine learning model (Python, scikit-learn) for pressure-ulcer risk prediction, 
+achieving 92–95% accuracy with sub-2-second response time  
+● Built a real-time React.js dashboard for live sensor visualization and AI-generated risk scoring, enabling faster caregiver 
+intervention  
+SustainaSphere | Gamified Sustainable Living Platform                                                                               — Sept 2025 to Dec 2025   
+● Built a full-stack web platform with integrated modules including a Carbon Footprint Calculator, gamified Eco-Pharmacy 
+Challenge, quiz system, and rule-based chatbot  
+● Designed and implemented core algorithms, a weighted carbon emission calculator (~95% accuracy) and a real-time 
+sustainability scoring engine for the gamified module  
+● Engineered secure user authentication and a MySQL backend to persist user data, quiz scores, and feedback across modules  
+RESEARCH PAPERS  
+● Explainable Multimodal Stacked Late Fusion Framework for Type 2 Diabetes Mellitus Prediction Using Clinical Data 
+and Retinal Fundus Images – SN Computer Science (4 July 2026 - Ongoing) 
+● Early Risk Prediction of Vitamin-D Deficiency using Data-Driven Machine Learning Approaches – AUTOCOM-2026 
+(22-24 Oct 2026) 
+● Predicting Depression Risk Among College Students Using a Composite Wellness Index and Risk Scoring Framework 
+– InCITe-2026 (26-27 Feb 2026) 
+ACHIEVEMENTS  
+● 3rd Position, ICAN 2025 Innovation Competition — SustainaSphere  
+● Filed an Indian Patent for the Smart Mattress healthcare innovation (co-inventor)  
+● Authored 3 research papers accepted at national and international conferences  
+CERTIFICATIONS  
+● Digital Personal Data Protection Act, 2023 (DPDPA)  
+● Cisco Networking Academy – Introduction to Cybersecurity (Cisco)  
+● Udemy – Cyber Security: Information Security, Combat Cyber Threats & ChatGPT  
+● Deloitte (Forage) – Data Analytics Job Simulation (Data Analysis & Forensic Technology) 
